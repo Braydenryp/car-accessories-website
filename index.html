@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoGear - Premium Car Accessories</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">AutoGear</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Premium Car Accessories</h1>
+            <p>Transform Your Vehicle with Quality Exterior & Interior Upgrades</p>
+            <button class="cta-btn" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">Shop Now</button>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Our Collections</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterProducts('all')">All</button>
+                <button class="filter-btn" onclick="filterProducts('exterior')">Exterior</button>
+                <button class="filter-btn" onclick="filterProducts('interior')">Interior</button>
+            </div>
+            <div class="products-grid">
+                <!-- Exterior Products -->
+                <div class="product-card" data-category="exterior">
+                    <img src="https://via.placeholder.com/250x250?text=Alloy+Wheels" alt="Alloy Wheels">
+                    <h3>Premium Alloy Wheels</h3>
+                    <p class="category">Exterior</p>
+                    <p class="price">$599.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="exterior">
+                    <img src="https://via.placeholder.com/250x250?text=LED+Headlights" alt="LED Headlights">
+                    <h3>LED Headlight Upgrade</h3>
+                    <p class="category">Exterior</p>
+                    <p class="price">$349.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="exterior">
+                    <img src="https://via.placeholder.com/250x250?text=Body+Kit" alt="Body Kit">
+                    <h3>Aerodynamic Body Kit</h3>
+                    <p class="category">Exterior</p>
+                    <p class="price">$799.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="exterior">
+                    <img src="https://via.placeholder.com/250x250?text=Roof+Rack" alt="Roof Rack">
+                    <h3>Universal Roof Rack</h3>
+                    <p class="category">Exterior</p>
+                    <p class="price">$229.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Interior Products -->
+                <div class="product-card" data-category="interior">
+                    <img src="https://via.placeholder.com/250x250?text=Leather+Seats" alt="Leather Seats">
+                    <h3>Premium Leather Seat Covers</h3>
+                    <p class="category">Interior</p>
+                    <p class="price">$449.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="interior">
+                    <img src="https://via.placeholder.com/250x250?text=Dashboard+Mat" alt="Dashboard Mat">
+                    <h3>Custom Dashboard Mat</h3>
+                    <p class="category">Interior</p>
+                    <p class="price">$79.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="interior">
+                    <img src="https://via.placeholder.com/250x250?text=Floor+Mats" alt="Floor Mats">
+                    <h3>Luxury Floor Mats Set</h3>
+                    <p class="category">Interior</p>
+                    <p class="price">$129.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-category="interior">
+                    <img src="https://via.placeholder.com/250x250?text=Steering+Wheel" alt="Steering Wheel">
+                    <h3>Sport Steering Wheel Cover</h3>
+                    <p class="category">Interior</p>
+                    <p class="price">$49.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About AutoGear</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>AutoGear is your one-stop destination for premium car accessories. Since 2015, we've been dedicated to providing high-quality products that enhance both the aesthetics and functionality of your vehicle.</p>
+                    <p>Our carefully curated collection includes the latest exterior and interior accessories from trusted manufacturers, ensuring you get the best value for your investment.</p>
+                    <ul class="features">
+                        <li>✓ Premium Quality Products</li>
+                        <li>✓ Fast & Free Shipping</li>
+                        <li>✓ Expert Installation Support</li>
+                        <li>✓ 30-Day Money Back Guarantee</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/400x300?text=Car+Accessories" alt="AutoGear Showroom">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <select required>
+                        <option value="">Select Subject</option>
+                        <option value="product">Product Inquiry</option>
+                        <option value="installation">Installation Help</option>
+                        <option value="shipping">Shipping Question</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📍 Address</h3>
+                        <p>123 Auto Street, Motor City, CA 90210</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📞 Phone</h3>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <p>support@autogear.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>🕐 Hours</h3>
+                        <p>Mon - Fri: 9AM - 6PM<br>Sat: 10AM - 4PM<br>Sun: Closed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 AutoGear. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
